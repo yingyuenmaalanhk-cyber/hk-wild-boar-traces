@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-11-03",
- "reference_date": "2026-10-30",
+ "generated_at": "2026-12-01",
+ "reference_date": "2026-11-26",
  "totals": {
-  "records": 175,
-  "boars": 321,
-  "locations": 83,
+  "records": 226,
+  "boars": 410,
+  "locations": 98,
   "districts_covered": 15,
-  "mapped_records": 173,
-  "official_records": 175,
+  "mapped_records": 221,
+  "official_records": 226,
   "community_records": 0
  },
  "monthly": [
@@ -30,78 +30,90 @@
    "month": "2026-10",
    "records": 53,
    "boars": 73
+  },
+  {
+   "month": "2026-11",
+   "records": 51,
+   "boars": 89
   }
  ],
  "by_district": [
   {
    "district": "西貢區",
    "district_en": "Sai Kung",
-   "records": 30,
-   "boars": 54,
-   "locations": 11
+   "records": 39,
+   "boars": 65,
+   "locations": 12
   },
   {
    "district": "大埔區",
    "district_en": "Tai Po",
-   "records": 24,
-   "boars": 42,
-   "locations": 11
+   "records": 29,
+   "boars": 50,
+   "locations": 12
   },
   {
    "district": "北區",
    "district_en": "North",
-   "records": 14,
-   "boars": 36,
-   "locations": 5
-  },
-  {
-   "district": "南區",
-   "district_en": "Southern",
    "records": 15,
-   "boars": 30,
-   "locations": 8
-  },
-  {
-   "district": "中西區",
-   "district_en": "Central and Western",
-   "records": 15,
-   "boars": 26,
-   "locations": 9
-  },
-  {
-   "district": null,
-   "district_en": null,
-   "records": 10,
-   "boars": 20,
+   "boars": 40,
    "locations": 5
-  },
-  {
-   "district": "沙田區",
-   "district_en": "Sha Tin",
-   "records": 16,
-   "boars": 20,
-   "locations": 9
   },
   {
    "district": "屯門區",
    "district_en": "Tuen Mun",
-   "records": 6,
-   "boars": 17,
-   "locations": 3
+   "records": 13,
+   "boars": 38,
+   "locations": 6
+  },
+  {
+   "district": "南區",
+   "district_en": "Southern",
+   "records": 20,
+   "boars": 37,
+   "locations": 9
+  },
+  {
+   "district": "中西區",
+   "district_en": "Central and Western",
+   "records": 19,
+   "boars": 30,
+   "locations": 10
   },
   {
    "district": "黃大仙區",
    "district_en": "Wong Tai Sin",
-   "records": 9,
-   "boars": 17,
+   "records": 12,
+   "boars": 25,
    "locations": 2
+  },
+  {
+   "district": null,
+   "district_en": null,
+   "records": 13,
+   "boars": 24,
+   "locations": 8
+  },
+  {
+   "district": "沙田區",
+   "district_en": "Sha Tin",
+   "records": 19,
+   "boars": 23,
+   "locations": 10
+  },
+  {
+   "district": "荃灣區",
+   "district_en": "Tsuen Wan",
+   "records": 11,
+   "boars": 22,
+   "locations": 4
   },
   {
    "district": "元朗區",
    "district_en": "Yuen Long",
-   "records": 8,
-   "boars": 16,
-   "locations": 6
+   "records": 12,
+   "boars": 21,
+   "locations": 8
   },
   {
    "district": "觀塘區",
@@ -113,16 +125,9 @@
   {
    "district": "灣仔區",
    "district_en": "Wan Chai",
-   "records": 8,
-   "boars": 10,
-   "locations": 3
-  },
-  {
-   "district": "荃灣區",
-   "district_en": "Tsuen Wan",
-   "records": 5,
-   "boars": 10,
-   "locations": 3
+   "records": 9,
+   "boars": 12,
+   "locations": 4
   },
   {
    "district": "東區",
@@ -149,23 +154,23 @@
  "count_bands": [
   {
    "band": "1",
-   "records": 105,
-   "boars": 105
+   "records": 136,
+   "boars": 136
   },
   {
    "band": "2-3",
-   "records": 53,
-   "boars": 126
+   "records": 68,
+   "boars": 158
   },
   {
    "band": "4-6",
-   "records": 15,
-   "boars": 72
+   "records": 19,
+   "boars": 88
   },
   {
    "band": "7+",
-   "records": 2,
-   "boars": 18
+   "records": 3,
+   "boars": 28
   }
  ],
  "locations": [
@@ -174,11 +179,23 @@
    "district": "黃大仙區",
    "lat": 22.34199,
    "lon": 114.195473,
-   "records": 6,
-   "boars": 13,
+   "records": 9,
+   "boars": 21,
    "first_date": "2026-07-03",
-   "last_date": "2026-10-15",
-   "days_since_last": 15,
+   "last_date": "2026-11-19",
+   "days_since_last": 7,
+   "activity": "high"
+  },
+  {
+   "name": "富地路",
+   "district": "屯門區",
+   "lat": 22.407253,
+   "lon": 113.985439,
+   "records": 2,
+   "boars": 14,
+   "first_date": "2026-11-02",
+   "last_date": "2026-11-12",
+   "days_since_last": 14,
    "activity": "high"
   },
   {
@@ -190,8 +207,20 @@
    "boars": 13,
    "first_date": "2026-07-29",
    "last_date": "2026-09-03",
-   "days_since_last": 57,
+   "days_since_last": 84,
    "activity": "medium"
+  },
+  {
+   "name": "達福路",
+   "district": "屯門區",
+   "lat": 22.418719,
+   "lon": 113.992199,
+   "records": 5,
+   "boars": 12,
+   "first_date": "2026-07-17",
+   "last_date": "2026-11-12",
+   "days_since_last": 14,
+   "activity": "high"
   },
   {
    "name": "山南路",
@@ -202,8 +231,68 @@
    "boars": 12,
    "first_date": "2026-09-15",
    "last_date": "2026-09-16",
-   "days_since_last": 44,
+   "days_since_last": 71,
    "activity": "medium"
+  },
+  {
+   "name": "輋下",
+   "district": "大埔區",
+   "lat": 22.430184,
+   "lon": 114.262439,
+   "records": 9,
+   "boars": 11,
+   "first_date": "2026-08-04",
+   "last_date": "2026-11-10",
+   "days_since_last": 16,
+   "activity": "high"
+  },
+  {
+   "name": "和合石",
+   "district": "北區",
+   "lat": 22.482701,
+   "lon": 114.148679,
+   "records": 5,
+   "boars": 11,
+   "first_date": "2026-07-30",
+   "last_date": "2026-11-17",
+   "days_since_last": 9,
+   "activity": "high"
+  },
+  {
+   "name": "馬游塘",
+   "district": "西貢區",
+   "lat": 22.316965,
+   "lon": 114.24405,
+   "records": 5,
+   "boars": 11,
+   "first_date": "2026-07-08",
+   "last_date": "2026-11-20",
+   "days_since_last": 6,
+   "activity": "high"
+  },
+  {
+   "name": "馬己仙峽道",
+   "district": "中西區",
+   "lat": 22.269361,
+   "lon": 114.165415,
+   "records": 4,
+   "boars": 11,
+   "first_date": "2026-07-03",
+   "last_date": "2026-11-19",
+   "days_since_last": 7,
+   "activity": "high"
+  },
+  {
+   "name": "井欄樹",
+   "district": "西貢區",
+   "lat": 22.33604,
+   "lon": 114.238197,
+   "records": 6,
+   "boars": 10,
+   "first_date": "2026-07-08",
+   "last_date": "2026-11-12",
+   "days_since_last": 14,
+   "activity": "high"
   },
   {
    "name": "崇謙堂村",
@@ -214,8 +303,8 @@
    "boars": 10,
    "first_date": "2026-07-30",
    "last_date": "2026-10-14",
-   "days_since_last": 16,
-   "activity": "high"
+   "days_since_last": 43,
+   "activity": "medium"
   },
   {
    "name": "柴灣道",
@@ -226,56 +315,32 @@
    "boars": 10,
    "first_date": "2026-08-17",
    "last_date": "2026-09-23",
-   "days_since_last": 37,
+   "days_since_last": 64,
    "activity": "medium"
   },
   {
-   "name": "馬己仙峽道",
-   "district": "中西區",
-   "lat": 22.269361,
-   "lon": 114.165415,
-   "records": 3,
-   "boars": 10,
-   "first_date": "2026-07-03",
-   "last_date": "2026-08-12",
-   "days_since_last": 79,
-   "activity": "medium"
-  },
-  {
-   "name": "輋下",
-   "district": "大埔區",
-   "lat": 22.430184,
-   "lon": 114.262439,
-   "records": 8,
+   "name": "芙蓉山路",
+   "district": "荃灣區",
+   "lat": 22.376975,
+   "lon": 114.117583,
+   "records": 4,
    "boars": 9,
-   "first_date": "2026-08-04",
-   "last_date": "2026-10-29",
-   "days_since_last": 1,
+   "first_date": "2026-08-06",
+   "last_date": "2026-11-24",
+   "days_since_last": 2,
    "activity": "high"
   },
   {
-   "name": "達福路",
-   "district": "屯門區",
-   "lat": 22.418719,
-   "lon": 113.992199,
-   "records": 2,
-   "boars": 9,
-   "first_date": "2026-07-17",
-   "last_date": "2026-08-04",
-   "days_since_last": 87,
-   "activity": "medium"
-  },
-  {
-   "name": "井欄樹",
+   "name": "百勝角路",
    "district": "西貢區",
-   "lat": 22.33604,
-   "lon": 114.238197,
+   "lat": 22.303122,
+   "lon": 114.272617,
    "records": 5,
    "boars": 8,
-   "first_date": "2026-07-08",
-   "last_date": "2026-09-11",
-   "days_since_last": 49,
-   "activity": "medium"
+   "first_date": "2026-07-22",
+   "last_date": "2026-11-12",
+   "days_since_last": 14,
+   "activity": "high"
   },
   {
    "name": "碧雲道",
@@ -286,20 +351,8 @@
    "boars": 8,
    "first_date": "2026-08-13",
    "last_date": "2026-10-15",
-   "days_since_last": 15,
-   "activity": "high"
-  },
-  {
-   "name": "馬游塘",
-   "district": "西貢區",
-   "lat": 22.316965,
-   "lon": 114.24405,
-   "records": 3,
-   "boars": 8,
-   "first_date": "2026-07-08",
-   "last_date": "2026-10-15",
-   "days_since_last": 15,
-   "activity": "high"
+   "days_since_last": 42,
+   "activity": "medium"
   },
   {
    "name": "香港仔",
@@ -310,7 +363,7 @@
    "boars": 8,
    "first_date": "2026-08-13",
    "last_date": "2026-09-10",
-   "days_since_last": 50,
+   "days_since_last": 77,
    "activity": "medium"
   },
   {
@@ -322,32 +375,8 @@
    "boars": 7,
    "first_date": "2026-09-09",
    "last_date": "2026-10-13",
-   "days_since_last": 17,
-   "activity": "high"
-  },
-  {
-   "name": "和合石",
-   "district": "北區",
-   "lat": 22.482701,
-   "lon": 114.148679,
-   "records": 4,
-   "boars": 7,
-   "first_date": "2026-07-30",
-   "last_date": "2026-10-14",
-   "days_since_last": 16,
-   "activity": "high"
-  },
-  {
-   "name": "百勝角路",
-   "district": "西貢區",
-   "lat": 22.303122,
-   "lon": 114.272617,
-   "records": 4,
-   "boars": 7,
-   "first_date": "2026-07-22",
-   "last_date": "2026-10-16",
-   "days_since_last": 14,
-   "activity": "high"
+   "days_since_last": 44,
+   "activity": "medium"
   },
   {
    "name": "嘉澍路",
@@ -358,7 +387,7 @@
    "boars": 7,
    "first_date": "2026-09-08",
    "last_date": "2026-09-10",
-   "days_since_last": 50,
+   "days_since_last": 77,
    "activity": "medium"
   },
   {
@@ -370,19 +399,31 @@
    "boars": 7,
    "first_date": "2026-07-14",
    "last_date": "2026-09-03",
-   "days_since_last": 57,
+   "days_since_last": 84,
    "activity": "medium"
   },
   {
-   "name": "芙蓉山路",
-   "district": "荃灣區",
-   "lat": 22.376975,
-   "lon": 114.117583,
+   "name": "薄扶林道",
+   "district": "中西區",
+   "lat": 22.283763,
+   "lon": 114.133271,
    "records": 3,
    "boars": 7,
-   "first_date": "2026-08-06",
-   "last_date": "2026-10-21",
-   "days_since_last": 9,
+   "first_date": "2026-08-15",
+   "last_date": "2026-11-24",
+   "days_since_last": 2,
+   "activity": "high"
+  },
+  {
+   "name": "落路下",
+   "district": "沙田區",
+   "lat": 22.401538,
+   "lon": 114.201195,
+   "records": 5,
+   "boars": 6,
+   "first_date": "2026-07-14",
+   "last_date": "2026-11-26",
+   "days_since_last": 0,
    "activity": "high"
   },
   {
@@ -394,7 +435,19 @@
    "boars": 6,
    "first_date": "2026-07-08",
    "last_date": "2026-10-15",
-   "days_since_last": 15,
+   "days_since_last": 42,
+   "activity": "medium"
+  },
+  {
+   "name": "龍蝦灣路",
+   "district": "西貢區",
+   "lat": 22.303526,
+   "lon": 114.297682,
+   "records": 3,
+   "boars": 6,
+   "first_date": "2026-08-12",
+   "last_date": "2026-11-12",
+   "days_since_last": 14,
    "activity": "high"
   },
   {
@@ -406,8 +459,8 @@
    "boars": 6,
    "first_date": "2026-07-24",
    "last_date": "2026-08-06",
-   "days_since_last": 85,
-   "activity": "medium"
+   "days_since_last": 112,
+   "activity": "low"
   },
   {
    "name": "南生圍",
@@ -418,19 +471,7 @@
    "boars": 6,
    "first_date": "2026-07-16",
    "last_date": "2026-10-21",
-   "days_since_last": 9,
-   "activity": "high"
-  },
-  {
-   "name": "薄扶林道",
-   "district": "中西區",
-   "lat": 22.283763,
-   "lon": 114.133271,
-   "records": 2,
-   "boars": 6,
-   "first_date": "2026-08-15",
-   "last_date": "2026-09-10",
-   "days_since_last": 50,
+   "days_since_last": 36,
    "activity": "medium"
   },
   {
@@ -442,19 +483,43 @@
    "boars": 6,
    "first_date": "2026-07-09",
    "last_date": "2026-07-09",
-   "days_since_last": 113,
+   "days_since_last": 140,
    "activity": "low"
   },
   {
-   "name": "落路下",
-   "district": "沙田區",
-   "lat": 22.401538,
-   "lon": 114.201195,
-   "records": 4,
+   "name": "數碼港",
+   "district": "南區",
+   "lat": 22.260755,
+   "lon": 114.130237,
+   "records": 5,
    "boars": 5,
-   "first_date": "2026-07-14",
-   "last_date": "2026-10-30",
-   "days_since_last": 0,
+   "first_date": "2026-08-05",
+   "last_date": "2026-11-24",
+   "days_since_last": 2,
+   "activity": "high"
+  },
+  {
+   "name": "菠蘿輋",
+   "district": "西貢區",
+   "lat": 22.380989,
+   "lon": 114.264132,
+   "records": 5,
+   "boars": 5,
+   "first_date": "2026-08-11",
+   "last_date": "2026-11-03",
+   "days_since_last": 23,
+   "activity": "high"
+  },
+  {
+   "name": "汀九",
+   "district": "荃灣區",
+   "lat": 22.369233,
+   "lon": 114.078559,
+   "records": 3,
+   "boars": 5,
+   "first_date": "2026-10-21",
+   "last_date": "2026-11-25",
+   "days_since_last": 1,
    "activity": "high"
   },
   {
@@ -466,20 +531,20 @@
    "boars": 5,
    "first_date": "2026-10-08",
    "last_date": "2026-10-30",
-   "days_since_last": 0,
+   "days_since_last": 27,
    "activity": "high"
   },
   {
-   "name": "龍蝦灣路",
-   "district": "西貢區",
-   "lat": 22.303526,
-   "lon": 114.297682,
+   "name": "石蓮路",
+   "district": "大埔區",
+   "lat": 22.446802,
+   "lon": 114.154867,
    "records": 2,
    "boars": 5,
-   "first_date": "2026-08-12",
-   "last_date": "2026-09-08",
-   "days_since_last": 52,
-   "activity": "medium"
+   "first_date": "2026-10-08",
+   "last_date": "2026-11-17",
+   "days_since_last": 9,
+   "activity": "high"
   },
   {
    "name": "新運路",
@@ -490,32 +555,56 @@
    "boars": 5,
    "first_date": "2026-08-21",
    "last_date": "2026-08-21",
-   "days_since_last": 70,
-   "activity": "medium"
+   "days_since_last": 97,
+   "activity": "low"
   },
   {
-   "name": "數碼港",
-   "district": "南區",
-   "lat": 22.260755,
-   "lon": 114.130237,
-   "records": 4,
-   "boars": 4,
-   "first_date": "2026-08-05",
-   "last_date": "2026-08-26",
-   "days_since_last": 65,
-   "activity": "medium"
-  },
-  {
-   "name": "菠蘿輋",
+   "name": "滘西洲",
    "district": "西貢區",
-   "lat": 22.380989,
-   "lon": 114.264132,
+   "lat": 22.361483,
+   "lon": 114.312631,
    "records": 4,
    "boars": 4,
-   "first_date": "2026-08-11",
-   "last_date": "2026-09-11",
-   "days_since_last": 49,
-   "activity": "medium"
+   "first_date": "2026-09-07",
+   "last_date": "2026-11-02",
+   "days_since_last": 24,
+   "activity": "high"
+  },
+  {
+   "name": "石澳",
+   "district": "南區",
+   "lat": 22.233167,
+   "lon": 114.250033,
+   "records": 4,
+   "boars": 4,
+   "first_date": "2026-08-10",
+   "last_date": "2026-11-24",
+   "days_since_last": 2,
+   "activity": "high"
+  },
+  {
+   "name": "上角山路",
+   "district": "荃灣區",
+   "lat": 22.382932,
+   "lon": 114.124668,
+   "records": 3,
+   "boars": 4,
+   "first_date": "2026-10-21",
+   "last_date": "2026-11-24",
+   "days_since_last": 2,
+   "activity": "high"
+  },
+  {
+   "name": "泰亨",
+   "district": "大埔區",
+   "lat": 22.468819,
+   "lon": 114.151947,
+   "records": 3,
+   "boars": 4,
+   "first_date": "2026-09-15",
+   "last_date": "2026-11-18",
+   "days_since_last": 8,
+   "activity": "high"
   },
   {
    "name": "竹園道",
@@ -526,7 +615,31 @@
    "boars": 4,
    "first_date": "2026-08-28",
    "last_date": "2026-10-19",
-   "days_since_last": 11,
+   "days_since_last": 38,
+   "activity": "medium"
+  },
+  {
+   "name": "黃麻角道",
+   "district": "南區",
+   "lat": 22.211521,
+   "lon": 114.216801,
+   "records": 3,
+   "boars": 4,
+   "first_date": "2026-10-27",
+   "last_date": "2026-11-26",
+   "days_since_last": 0,
+   "activity": "high"
+  },
+  {
+   "name": "林錦公路",
+   "district": "大埔區",
+   "lat": 22.433587,
+   "lon": 114.117272,
+   "records": 2,
+   "boars": 4,
+   "first_date": "2026-10-22",
+   "last_date": "2026-11-17",
+   "days_since_last": 9,
    "activity": "high"
   },
   {
@@ -538,7 +651,7 @@
    "boars": 4,
    "first_date": "2026-09-22",
    "last_date": "2026-09-23",
-   "days_since_last": 37,
+   "days_since_last": 64,
    "activity": "medium"
   },
   {
@@ -550,8 +663,8 @@
    "boars": 4,
    "first_date": "2026-08-05",
    "last_date": "2026-08-05",
-   "days_since_last": 86,
-   "activity": "medium"
+   "days_since_last": 113,
+   "activity": "low"
   },
   {
    "name": "石排灣道",
@@ -562,32 +675,44 @@
    "boars": 4,
    "first_date": "2026-07-18",
    "last_date": "2026-07-18",
-   "days_since_last": 104,
+   "days_since_last": 131,
    "activity": "low"
   },
   {
-   "name": "滘西洲",
-   "district": "西貢區",
-   "lat": 22.361483,
-   "lon": 114.312631,
-   "records": 3,
-   "boars": 3,
-   "first_date": "2026-09-07",
-   "last_date": "2026-10-20",
-   "days_since_last": 10,
+   "name": "荃錦交匯處",
+   "district": "荃灣區",
+   "lat": 22.375839,
+   "lon": 114.120375,
+   "records": 1,
+   "boars": 4,
+   "first_date": "2026-11-13",
+   "last_date": "2026-11-13",
+   "days_since_last": 13,
    "activity": "high"
   },
   {
-   "name": "石澳",
-   "district": "南區",
-   "lat": 22.233167,
-   "lon": 114.250033,
+   "name": "寶珊道",
+   "district": "中西區",
+   "lat": 22.280373,
+   "lon": 114.141648,
    "records": 3,
    "boars": 3,
-   "first_date": "2026-08-10",
-   "last_date": "2026-09-10",
-   "days_since_last": 50,
-   "activity": "medium"
+   "first_date": "2026-08-13",
+   "last_date": "2026-11-19",
+   "days_since_last": 7,
+   "activity": "high"
+  },
+  {
+   "name": "馬影徑",
+   "district": "沙田區",
+   "lat": 22.406225,
+   "lon": 114.203429,
+   "records": 3,
+   "boars": 3,
+   "first_date": "2026-07-15",
+   "last_date": "2026-11-26",
+   "days_since_last": 0,
+   "activity": "high"
   },
   {
    "name": "龍坪道",
@@ -598,8 +723,8 @@
    "boars": 3,
    "first_date": "2026-10-06",
    "last_date": "2026-10-21",
-   "days_since_last": 9,
-   "activity": "high"
+   "days_since_last": 36,
+   "activity": "medium"
   },
   {
    "name": "山貝路",
@@ -610,20 +735,20 @@
    "boars": 3,
    "first_date": "2026-07-17",
    "last_date": "2026-08-04",
-   "days_since_last": 87,
-   "activity": "medium"
+   "days_since_last": 114,
+   "activity": "low"
   },
   {
-   "name": "泰亨",
-   "district": "大埔區",
-   "lat": 22.468819,
-   "lon": 114.151947,
+   "name": "新潭路",
+   "district": "元朗區",
+   "lat": 22.462699,
+   "lon": 114.053523,
    "records": 2,
    "boars": 3,
-   "first_date": "2026-09-15",
-   "last_date": "2026-09-16",
-   "days_since_last": 44,
-   "activity": "medium"
+   "first_date": "2026-08-04",
+   "last_date": "2026-11-04",
+   "days_since_last": 22,
+   "activity": "high"
   },
   {
    "name": "穗禾路",
@@ -634,7 +759,7 @@
    "boars": 3,
    "first_date": "2026-08-18",
    "last_date": "2026-10-28",
-   "days_since_last": 2,
+   "days_since_last": 29,
    "activity": "high"
   },
   {
@@ -646,8 +771,8 @@
    "boars": 3,
    "first_date": "2026-09-16",
    "last_date": "2026-10-23",
-   "days_since_last": 7,
-   "activity": "high"
+   "days_since_last": 34,
+   "activity": "medium"
   },
   {
    "name": "顯田街",
@@ -658,8 +783,8 @@
    "boars": 3,
    "first_date": "2026-08-18",
    "last_date": "2026-08-19",
-   "days_since_last": 72,
-   "activity": "medium"
+   "days_since_last": 99,
+   "activity": "low"
   },
   {
    "name": "南圍",
@@ -670,19 +795,19 @@
    "boars": 3,
    "first_date": "2026-09-08",
    "last_date": "2026-09-08",
-   "days_since_last": 52,
+   "days_since_last": 79,
    "activity": "medium"
   },
   {
-   "name": "石蓮路",
-   "district": "大埔區",
-   "lat": 22.446802,
-   "lon": 114.154867,
+   "name": "環角道",
+   "district": "南區",
+   "lat": 22.222272,
+   "lon": 114.205686,
    "records": 1,
    "boars": 3,
-   "first_date": "2026-10-08",
-   "last_date": "2026-10-08",
-   "days_since_last": 22,
+   "first_date": "2026-11-24",
+   "last_date": "2026-11-24",
+   "days_since_last": 2,
    "activity": "high"
   },
   {
@@ -694,7 +819,7 @@
    "boars": 3,
    "first_date": "2026-09-03",
    "last_date": "2026-09-03",
-   "days_since_last": 57,
+   "days_since_last": 84,
    "activity": "medium"
   },
   {
@@ -706,20 +831,8 @@
    "boars": 2,
    "first_date": "2026-08-18",
    "last_date": "2026-08-19",
-   "days_since_last": 72,
-   "activity": "medium"
-  },
-  {
-   "name": "寶珊道",
-   "district": "中西區",
-   "lat": 22.280373,
-   "lon": 114.141648,
-   "records": 2,
-   "boars": 2,
-   "first_date": "2026-08-13",
-   "last_date": "2026-10-29",
-   "days_since_last": 1,
-   "activity": "high"
+   "days_since_last": 99,
+   "activity": "low"
   },
   {
    "name": "廈門灣",
@@ -730,8 +843,8 @@
    "boars": 2,
    "first_date": "2026-07-21",
    "last_date": "2026-08-11",
-   "days_since_last": 80,
-   "activity": "medium"
+   "days_since_last": 107,
+   "activity": "low"
   },
   {
    "name": "旭龢道",
@@ -742,8 +855,8 @@
    "boars": 2,
    "first_date": "2026-08-13",
    "last_date": "2026-10-22",
-   "days_since_last": 8,
-   "activity": "high"
+   "days_since_last": 35,
+   "activity": "medium"
   },
   {
    "name": "沙欄",
@@ -754,8 +867,8 @@
    "boars": 2,
    "first_date": "2026-09-16",
    "last_date": "2026-10-23",
-   "days_since_last": 7,
-   "activity": "high"
+   "days_since_last": 34,
+   "activity": "medium"
   },
   {
    "name": "波老道",
@@ -766,7 +879,19 @@
    "boars": 2,
    "first_date": "2026-10-06",
    "last_date": "2026-10-07",
-   "days_since_last": 23,
+   "days_since_last": 50,
+   "activity": "medium"
+  },
+  {
+   "name": "環保大道",
+   "district": "西貢區",
+   "lat": 22.296406,
+   "lon": 114.272927,
+   "records": 2,
+   "boars": 2,
+   "first_date": "2026-09-24",
+   "last_date": "2026-11-12",
+   "days_since_last": 14,
    "activity": "high"
   },
   {
@@ -778,19 +903,19 @@
    "boars": 2,
    "first_date": "2026-07-09",
    "last_date": "2026-09-23",
-   "days_since_last": 37,
+   "days_since_last": 64,
    "activity": "medium"
   },
   {
-   "name": "馬影徑",
-   "district": "沙田區",
-   "lat": 22.406225,
-   "lon": 114.203429,
+   "name": "竹攸路",
+   "district": "元朗區",
+   "lat": 22.473364,
+   "lon": 114.06509,
    "records": 2,
    "boars": 2,
-   "first_date": "2026-07-15",
-   "last_date": "2026-10-27",
-   "days_since_last": 3,
+   "first_date": "2026-11-03",
+   "last_date": "2026-11-04",
+   "days_since_last": 22,
    "activity": "high"
   },
   {
@@ -802,31 +927,43 @@
    "boars": 2,
    "first_date": "2026-08-20",
    "last_date": "2026-10-13",
-   "days_since_last": 17,
-   "activity": "high"
-  },
-  {
-   "name": "新潭路",
-   "district": "元朗區",
-   "lat": 22.462699,
-   "lon": 114.053523,
-   "records": 1,
-   "boars": 2,
-   "first_date": "2026-08-04",
-   "last_date": "2026-08-04",
-   "days_since_last": 87,
+   "days_since_last": 44,
    "activity": "medium"
   },
   {
-   "name": "林錦公路",
-   "district": "大埔區",
-   "lat": 22.433587,
-   "lon": 114.117272,
+   "name": "掃管笏",
+   "district": "屯門區",
+   "lat": 22.375191,
+   "lon": 114.001755,
    "records": 1,
    "boars": 2,
-   "first_date": "2026-10-22",
-   "last_date": "2026-10-22",
-   "days_since_last": 8,
+   "first_date": "2026-11-06",
+   "last_date": "2026-11-06",
+   "days_since_last": 20,
+   "activity": "high"
+  },
+  {
+   "name": "數碼港路",
+   "district": null,
+   "lat": null,
+   "lon": null,
+   "records": 1,
+   "boars": 2,
+   "first_date": "2026-11-17",
+   "last_date": "2026-11-17",
+   "days_since_last": 9,
+   "activity": "high"
+  },
+  {
+   "name": "景新徑",
+   "district": "屯門區",
+   "lat": 22.402957,
+   "lon": 113.981219,
+   "records": 1,
+   "boars": 2,
+   "first_date": "2026-11-05",
+   "last_date": "2026-11-05",
+   "days_since_last": 21,
    "activity": "high"
   },
   {
@@ -838,19 +975,19 @@
    "boars": 2,
    "first_date": "2026-09-22",
    "last_date": "2026-09-22",
-   "days_since_last": 38,
+   "days_since_last": 65,
    "activity": "medium"
   },
   {
-   "name": "汀九",
-   "district": "荃灣區",
-   "lat": 22.369233,
-   "lon": 114.078559,
+   "name": "落馬洲路",
+   "district": "元朗區",
+   "lat": 22.503646,
+   "lon": 114.082775,
    "records": 1,
    "boars": 2,
-   "first_date": "2026-10-21",
-   "last_date": "2026-10-21",
-   "days_since_last": 9,
+   "first_date": "2026-11-04",
+   "last_date": "2026-11-04",
+   "days_since_last": 22,
    "activity": "high"
   },
   {
@@ -862,31 +999,19 @@
    "boars": 2,
    "first_date": "2026-10-27",
    "last_date": "2026-10-27",
-   "days_since_last": 3,
+   "days_since_last": 30,
    "activity": "high"
   },
   {
-   "name": "黃麻角道",
-   "district": "南區",
-   "lat": 22.211521,
-   "lon": 114.216801,
+   "name": "金馬麟山道",
+   "district": "灣仔區",
+   "lat": 22.264264,
+   "lon": 114.169779,
    "records": 1,
    "boars": 2,
-   "first_date": "2026-10-27",
-   "last_date": "2026-10-27",
-   "days_since_last": 3,
-   "activity": "high"
-  },
-  {
-   "name": "上角山路",
-   "district": "荃灣區",
-   "lat": 22.382932,
-   "lon": 114.124668,
-   "records": 1,
-   "boars": 1,
-   "first_date": "2026-10-21",
-   "last_date": "2026-10-21",
-   "days_since_last": 9,
+   "first_date": "2026-11-19",
+   "last_date": "2026-11-19",
+   "days_since_last": 7,
    "activity": "high"
   },
   {
@@ -898,7 +1023,7 @@
    "boars": 1,
    "first_date": "2026-10-27",
    "last_date": "2026-10-27",
-   "days_since_last": 3,
+   "days_since_last": 30,
    "activity": "high"
   },
   {
@@ -910,8 +1035,8 @@
    "boars": 1,
    "first_date": "2026-10-08",
    "last_date": "2026-10-08",
-   "days_since_last": 22,
-   "activity": "high"
+   "days_since_last": 49,
+   "activity": "medium"
   },
   {
    "name": "卑路乍街",
@@ -922,8 +1047,8 @@
    "boars": 1,
    "first_date": "2026-10-15",
    "last_date": "2026-10-15",
-   "days_since_last": 15,
-   "activity": "high"
+   "days_since_last": 42,
+   "activity": "medium"
   },
   {
    "name": "南風道",
@@ -934,8 +1059,20 @@
    "boars": 1,
    "first_date": "2026-09-09",
    "last_date": "2026-09-09",
-   "days_since_last": 51,
+   "days_since_last": 78,
    "activity": "medium"
+  },
+  {
+   "name": "嘉樹路",
+   "district": null,
+   "lat": null,
+   "lon": null,
+   "records": 1,
+   "boars": 1,
+   "first_date": "2026-11-03",
+   "last_date": "2026-11-03",
+   "days_since_last": 23,
+   "activity": "high"
   },
   {
    "name": "堪仕達道",
@@ -946,7 +1083,7 @@
    "boars": 1,
    "first_date": "2026-09-23",
    "last_date": "2026-09-23",
-   "days_since_last": 37,
+   "days_since_last": 64,
    "activity": "medium"
   },
   {
@@ -958,7 +1095,7 @@
    "boars": 1,
    "first_date": "2026-09-18",
    "last_date": "2026-09-18",
-   "days_since_last": 42,
+   "days_since_last": 69,
    "activity": "medium"
   },
   {
@@ -970,8 +1107,8 @@
    "boars": 1,
    "first_date": "2026-08-03",
    "last_date": "2026-08-03",
-   "days_since_last": 88,
-   "activity": "medium"
+   "days_since_last": 115,
+   "activity": "low"
   },
   {
    "name": "康健路",
@@ -982,8 +1119,8 @@
    "boars": 1,
    "first_date": "2026-10-15",
    "last_date": "2026-10-15",
-   "days_since_last": 15,
-   "activity": "high"
+   "days_since_last": 42,
+   "activity": "medium"
   },
   {
    "name": "恆信街",
@@ -994,8 +1131,44 @@
    "boars": 1,
    "first_date": "2026-08-11",
    "last_date": "2026-08-11",
-   "days_since_last": 80,
-   "activity": "medium"
+   "days_since_last": 107,
+   "activity": "low"
+  },
+  {
+   "name": "恆輝街",
+   "district": "沙田區",
+   "lat": 22.415226,
+   "lon": 114.226186,
+   "records": 1,
+   "boars": 1,
+   "first_date": "2026-11-03",
+   "last_date": "2026-11-03",
+   "days_since_last": 23,
+   "activity": "high"
+  },
+  {
+   "name": "施勳道",
+   "district": "中西區",
+   "lat": 22.270492,
+   "lon": 114.157096,
+   "records": 1,
+   "boars": 1,
+   "first_date": "2026-11-17",
+   "last_date": "2026-11-17",
+   "days_since_last": 9,
+   "activity": "high"
+  },
+  {
+   "name": "景峰徑",
+   "district": null,
+   "lat": null,
+   "lon": null,
+   "records": 1,
+   "boars": 1,
+   "first_date": "2026-11-06",
+   "last_date": "2026-11-06",
+   "days_since_last": 20,
+   "activity": "high"
   },
   {
    "name": "梅道",
@@ -1006,7 +1179,19 @@
    "boars": 1,
    "first_date": "2026-10-13",
    "last_date": "2026-10-13",
-   "days_since_last": 17,
+   "days_since_last": 44,
+   "activity": "medium"
+  },
+  {
+   "name": "汀角路",
+   "district": "大埔區",
+   "lat": 22.452049,
+   "lon": 114.165305,
+   "records": 1,
+   "boars": 1,
+   "first_date": "2026-11-17",
+   "last_date": "2026-11-17",
+   "days_since_last": 9,
    "activity": "high"
   },
   {
@@ -1018,7 +1203,7 @@
    "boars": 1,
    "first_date": "2026-07-30",
    "last_date": "2026-07-30",
-   "days_since_last": 92,
+   "days_since_last": 119,
    "activity": "low"
   },
   {
@@ -1030,20 +1215,8 @@
    "boars": 1,
    "first_date": "2026-07-30",
    "last_date": "2026-07-30",
-   "days_since_last": 92,
+   "days_since_last": 119,
    "activity": "low"
-  },
-  {
-   "name": "環保大道",
-   "district": "西貢區",
-   "lat": 22.296406,
-   "lon": 114.272927,
-   "records": 1,
-   "boars": 1,
-   "first_date": "2026-09-24",
-   "last_date": "2026-09-24",
-   "days_since_last": 36,
-   "activity": "medium"
   },
   {
    "name": "真善路",
@@ -1054,8 +1227,8 @@
    "boars": 1,
    "first_date": "2026-10-21",
    "last_date": "2026-10-21",
-   "days_since_last": 9,
-   "activity": "high"
+   "days_since_last": 36,
+   "activity": "medium"
   },
   {
    "name": "碗窰路",
@@ -1066,7 +1239,7 @@
    "boars": 1,
    "first_date": "2026-09-22",
    "last_date": "2026-09-22",
-   "days_since_last": 38,
+   "days_since_last": 65,
    "activity": "medium"
   },
   {
@@ -1078,8 +1251,8 @@
    "boars": 1,
    "first_date": "2026-10-22",
    "last_date": "2026-10-22",
-   "days_since_last": 8,
-   "activity": "high"
+   "days_since_last": 35,
+   "activity": "medium"
   },
   {
    "name": "耀興道",
@@ -1090,8 +1263,8 @@
    "boars": 1,
    "first_date": "2026-10-13",
    "last_date": "2026-10-13",
-   "days_since_last": 17,
-   "activity": "high"
+   "days_since_last": 44,
+   "activity": "medium"
   },
   {
    "name": "荔景山路",
@@ -1102,8 +1275,8 @@
    "boars": 1,
    "first_date": "2026-10-02",
    "last_date": "2026-10-02",
-   "days_since_last": 28,
-   "activity": "high"
+   "days_since_last": 55,
+   "activity": "medium"
   },
   {
    "name": "荔枝窩",
@@ -1114,8 +1287,20 @@
    "boars": 1,
    "first_date": "2026-08-25",
    "last_date": "2026-08-25",
-   "days_since_last": 66,
-   "activity": "medium"
+   "days_since_last": 93,
+   "activity": "low"
+  },
+  {
+   "name": "菠蘿輋徑",
+   "district": "西貢區",
+   "lat": 22.377535,
+   "lon": 114.262697,
+   "records": 1,
+   "boars": 1,
+   "first_date": "2026-11-03",
+   "last_date": "2026-11-03",
+   "days_since_last": 23,
+   "activity": "high"
   },
   {
    "name": "香雪道",
@@ -1126,7 +1311,7 @@
    "boars": 1,
    "first_date": "2026-10-29",
    "last_date": "2026-10-29",
-   "days_since_last": 1,
+   "days_since_last": 28,
    "activity": "high"
   },
   {
@@ -1138,8 +1323,8 @@
    "boars": 1,
    "first_date": "2026-08-19",
    "last_date": "2026-08-19",
-   "days_since_last": 72,
-   "activity": "medium"
+   "days_since_last": 99,
+   "activity": "low"
   },
   {
    "name": "馬鞍山",
@@ -1150,7 +1335,7 @@
    "boars": 1,
    "first_date": "2026-10-28",
    "last_date": "2026-10-28",
-   "days_since_last": 2,
+   "days_since_last": 29,
    "activity": "high"
   },
   {
@@ -1162,7 +1347,7 @@
    "boars": 1,
    "first_date": "2026-09-16",
    "last_date": "2026-09-16",
-   "days_since_last": 44,
+   "days_since_last": 71,
    "activity": "medium"
   }
  ]

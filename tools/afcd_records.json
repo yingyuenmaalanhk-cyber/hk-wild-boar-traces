@@ -1048,5 +1048,311 @@
   "action_date": "2026-10-30",
   "location_name": "西徑",
   "boar_count": 1
+ },
+ {
+  "action_number": "1396",
+  "action_date": "2026-11-02",
+  "location_name": "滘西洲",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1397",
+  "action_date": "2026-11-02",
+  "location_name": "富地路",
+  "boar_count": 10
+ },
+ {
+  "action_number": "1398",
+  "action_date": "2026-11-03",
+  "location_name": "菠蘿輋徑",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1399",
+  "action_date": "2026-11-03",
+  "location_name": "菠蘿輋",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1400",
+  "action_date": "2026-11-03",
+  "location_name": "嘉樹路",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1401",
+  "action_date": "2026-11-03",
+  "location_name": "達福路",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1402",
+  "action_date": "2026-11-03",
+  "location_name": "竹攸路",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1403",
+  "action_date": "2026-11-03",
+  "location_name": "恆輝街",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1404",
+  "action_date": "2026-11-04",
+  "location_name": "落馬洲路",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1405",
+  "action_date": "2026-11-04",
+  "location_name": "竹攸路",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1406",
+  "action_date": "2026-11-04",
+  "location_name": "新潭路",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1407",
+  "action_date": "2026-11-04",
+  "location_name": "達福路",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1408",
+  "action_date": "2026-11-05",
+  "location_name": "景新徑",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1409",
+  "action_date": "2026-11-06",
+  "location_name": "景峰徑",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1410",
+  "action_date": "2026-11-06",
+  "location_name": "掃管笏",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1411",
+  "action_date": "2026-11-10",
+  "location_name": "輋下",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1412",
+  "action_date": "2026-11-12",
+  "location_name": "井欄樹",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1413",
+  "action_date": "2026-11-12",
+  "location_name": "百勝角路",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1414",
+  "action_date": "2026-11-12",
+  "location_name": "沙田坳道",
+  "boar_count": 3
+ },
+ {
+  "action_number": "1415",
+  "action_date": "2026-11-12",
+  "location_name": "環保大道",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1416",
+  "action_date": "2026-11-12",
+  "location_name": "富地路",
+  "boar_count": 4
+ },
+ {
+  "action_number": "1417",
+  "action_date": "2026-11-12",
+  "location_name": "達福路",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1418",
+  "action_date": "2026-11-12",
+  "location_name": "龍蝦灣路",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1419",
+  "action_date": "2026-11-13",
+  "location_name": "荃錦交匯處",
+  "boar_count": 4
+ },
+ {
+  "action_number": "1420",
+  "action_date": "2026-11-13",
+  "location_name": "沙田坳道",
+  "boar_count": 4
+ },
+ {
+  "action_number": "1421",
+  "action_date": "2026-11-17",
+  "location_name": "汀角路",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1422",
+  "action_date": "2026-11-17",
+  "location_name": "和合石",
+  "boar_count": 4
+ },
+ {
+  "action_number": "1423",
+  "action_date": "2026-11-17",
+  "location_name": "林錦公路",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1424",
+  "action_date": "2026-11-17",
+  "location_name": "石蓮路",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1425",
+  "action_date": "2026-11-17",
+  "location_name": "數碼港路",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1426",
+  "action_date": "2026-11-17",
+  "location_name": "施勳道",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1427",
+  "action_date": "2026-11-18",
+  "location_name": "泰亨",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1428",
+  "action_date": "2026-11-19",
+  "location_name": "馬游塘",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1429",
+  "action_date": "2026-11-19",
+  "location_name": "馬己仙峽道",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1430",
+  "action_date": "2026-11-19",
+  "location_name": "寶珊道",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1431",
+  "action_date": "2026-11-19",
+  "location_name": "金馬麟山道",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1432",
+  "action_date": "2026-11-19",
+  "location_name": "沙田坳道",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1433",
+  "action_date": "2026-11-20",
+  "location_name": "馬游塘",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1434",
+  "action_date": "2026-11-23",
+  "location_name": "上角山路",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1435",
+  "action_date": "2026-11-24",
+  "location_name": "汀九",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1436",
+  "action_date": "2026-11-24",
+  "location_name": "芙蓉山路",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1437",
+  "action_date": "2026-11-24",
+  "location_name": "上角山路",
+  "boar_count": 2
+ },
+ {
+  "action_number": "1438",
+  "action_date": "2026-11-24",
+  "location_name": "黃麻角道",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1439",
+  "action_date": "2026-11-24",
+  "location_name": "數碼港",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1440",
+  "action_date": "2026-11-24",
+  "location_name": "石澳",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1441",
+  "action_date": "2026-11-24",
+  "location_name": "薄扶林道",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1442",
+  "action_date": "2026-11-24",
+  "location_name": "環角道",
+  "boar_count": 3
+ },
+ {
+  "action_number": "1443",
+  "action_date": "2026-11-25",
+  "location_name": "汀九",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1444",
+  "action_date": "2026-11-26",
+  "location_name": "落路下",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1445",
+  "action_date": "2026-11-26",
+  "location_name": "馬影徑",
+  "boar_count": 1
+ },
+ {
+  "action_number": "1446",
+  "action_date": "2026-11-26",
+  "location_name": "黃麻角道",
+  "boar_count": 1
  }
 ]
